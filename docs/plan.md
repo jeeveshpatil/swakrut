@@ -1,6 +1,6 @@
 # Plan
 
-Plans in plain words only. No code is written before 5 December 2026.
+Plans in plain words only. There is no code in this repository yet.
 
 ## Screens
 

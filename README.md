@@ -1,6 +1,6 @@
 # Swakrut (स्वकृत): Built it? Explain it.
 
-> **Status: idea stage.** This repository holds the plan and sketches only. As the event rules require, the prototype will be built on **5 December 2026** during **Build with Gemini: Pune Metro Edition** (GDG Pune), and the live Cloud Run URL will be added here then.
+> **Status: idea stage.** This repository holds a plan and sketches only. There is no working prototype here yet. The idea was planned for **Build with Gemini: Pune Metro Edition** (GDG Pune, 5 December 2026).
 
 **Challenge theme:** Education
 
@@ -21,7 +21,7 @@ Every final-year engineering, diploma, BCA and MCA student submits a project, an
 - **Project guides and external examiners** who run dozens of vivas a term.
 - Later: placement cells, internship recruiters and hackathon organisers.
 
-## What we'll build on 5 Dec (MVP)
+## Planned first version (MVP)
 
 1. **Start:** the student pastes a public GitHub repo URL, uploads the project report (PDF), optionally adds a photo, and picks English, हिंदी or मराठी.
 2. **Evidence map:** our server fetches the repo's files and commit history and computes plain facts (commit dates, authors, fork or not). Gemini reads the code, commits, report and photo together and returns a summary, report claims linked to code, anything "worth a second look", and 5 questions tied to specific files and commits.
@@ -60,7 +60,7 @@ flowchart LR
 - **Keys:** `GEMINI_API_KEY` and `GITHUB_TOKEN` stored in Secret Manager. They never go in this repo.
 - **No database** in the MVP.
 
-## Build plan for 5 Dec
+## Original build plan for 5 Dec
 
 | Time | Goal |
 | --- | --- |
@@ -71,7 +71,7 @@ flowchart LR
 | 12:30 | Feature freeze, final deploy, rehearsal |
 | before 14:00 | Submission |
 
-Built with Google Antigravity and Google AI Studio, the Gemini API and Google Cloud Run.
+Planned tools: Google Antigravity and Google AI Studio, the Gemini API and Google Cloud Run.
 
 ## Not in the hackathon build
 
@@ -90,5 +90,5 @@ Individual entry by **Jeevesh Patil** ([@jeeveshpatil](https://github.com/jeeves
 ## More
 
 - [`docs/plan.md`](docs/plan.md): screens, data each step returns, test set, demo script
-- [`docs/research.md`](docs/research.md): interview notes with students and examiners
+- [`docs/research.md`](docs/research.md): interview questions for students and examiners (no interviews recorded yet)
 - [`docs/sketches.md`](docs/sketches.md): screen sketches
